@@ -3,12 +3,12 @@ import com.vanniktech.maven.publish.KotlinJvm
 import com.vanniktech.maven.publish.SourcesJar
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     `java-library`
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
     id("io.gitlab.arturbosch.detekt") version "1.23.8"
     // Builds the javadoc jar Maven Central requires from the KDoc.
-    id("org.jetbrains.dokka") version "2.3.0"
+    id("org.jetbrains.dokka") version "2.3.1"
     // Sources and javadoc jars, signing, POM checks and the Central Portal upload.
     id("com.vanniktech.maven.publish") version "0.37.0"
 }
